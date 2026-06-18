@@ -1,0 +1,6 @@
+{
+  "name": "SmartTest",
+  "description": "Mobil-moslashuvchan test yechish va real vaqt tahlillariga ega premium o'quv platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
